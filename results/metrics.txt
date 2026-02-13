@@ -1,0 +1,30 @@
+--- News Classification Metrics ---
+Accuracy: 0.6992
+
+Classification Report:
+                          precision    recall  f1-score   support
+
+             alt.atheism       0.59      0.40      0.48       184
+           comp.graphics       0.57      0.64      0.60       179
+ comp.os.ms-windows.misc       0.66      0.65      0.66       181
+comp.sys.ibm.pc.hardware       0.52      0.68      0.59       174
+   comp.sys.mac.hardware       0.76      0.68      0.72       174
+          comp.windows.x       0.75      0.80      0.78       192
+            misc.forsale       0.80      0.75      0.78       218
+               rec.autos       0.72      0.70      0.71       175
+         rec.motorcycles       0.65      0.69      0.67       180
+      rec.sport.baseball       0.83      0.80      0.81       193
+        rec.sport.hockey       0.85      0.91      0.88       199
+               sci.crypt       0.79      0.78      0.78       184
+         sci.electronics       0.67      0.61      0.64       182
+                 sci.med       0.79      0.82      0.81       187
+               sci.space       0.79      0.73      0.76       197
+  soc.religion.christian       0.54      0.90      0.67       214
+      talk.politics.guns       0.57      0.81      0.67       156
+   talk.politics.mideast       0.83      0.81      0.82       208
+      talk.politics.misc       0.77      0.48      0.59       157
+      talk.religion.misc       0.75      0.05      0.09       129
+
+                accuracy                           0.70      3663
+               macro avg       0.71      0.68      0.67      3663
+            weighted avg       0.71      0.70      0.69      3663
